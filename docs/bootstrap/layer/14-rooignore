@@ -1,0 +1,15 @@
+# Служебные каталоги сборки и кэшей — агентам читать не нужно
+.cpcache/
+.lsp/
+.clj-kondo/.cache/
+.nrepl-port
+target/
+node_modules/
+*.jar
+
+# Собранные артефакты
+native/ne-media.exe
+
+# Служебное VS Code/Git
+.git/
+.DS_Store
