@@ -139,7 +139,7 @@ customModes:
     groups:
       - read
       - - edit
-        - fileRegex: '^src/.*\.clj$|^native/.*\.(lisp|asd)$|^native/static/.*\.(html|css|js|png|jpg|svg|ico|woff2?)$'
+        - fileRegex: '^src/.*\.clj$|^native/.*\.(lisp|asd)$|^native/static/.*\.(html|css|js|png|jpg|jpeg|svg|ico|webp|woff2?)$|^native/static/.*\.(html|css|js|png|jpg|svg|ico|woff2?)$'
           description: "код обоих диалектов и статика монолита"
       - command
       - mcp

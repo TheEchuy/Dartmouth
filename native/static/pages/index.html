@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Native Events — Шоу, сопровождение мероприятий, студия звукозаписи, аренда</title>
+  <meta name="description" content="Шоу, сопровождение мероприятий, студия звукозаписи, аренда" />
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+  
+  <header class="navbar">
+  <div class="navbar__container container">
+    <div class="navbar__left">
+      <a href="/" class="navbar__logo">
+        <img src="/static/images/logo.png" alt="Native Events" width="80" height="80" style="max-width: 80px; width: 80px; height: auto;" />
+      </a>
+    </div>
+
+    <nav class="navbar__center" id="navbar-center">
+      <ul class="navbar__list">
+        
+        <li class="navbar__item">
+          <a href="/">Главная</a>
+        </li>
+        
+        <li class="navbar__item">
+          <a href="/events">Обеспечение событий</a>
+        </li>
+        
+        <li class="navbar__item">
+          <a href="/studio">Студийная работа</a>
+        </li>
+        
+        <li class="navbar__item">
+          <a href="#contact">Контакты</a>
+        </li>
+        
+      </ul>
+    </nav>
+
+    <div class="navbar__right">
+      <div class="navbar__phone">
+        <a href="tel:+79951140907" target="_blank" rel="noreferrer noopener">+7 995 114 09 07</a>
+      </div>
+      <div class="navbar__socials">
+        
+        <div class="social-links">
+  <a href="https://vk.com/nativeevents" target="_blank" rel="nofollow noopener noreferrer" aria-label="vk">
+    <svg class="social-icon" role="presentation" width="30" height="30" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path fill-rule="evenodd" clip-rule="evenodd" d="M50 100c27.614 0 50-22.386 50-50S77.614 0 50 0 0 22.386 0 50s22.386 50 50 50ZM25 34c.406 19.488 10.15 31.2 27.233 31.2h.968V54.05c6.278.625 11.024 5.216 12.93 11.15H75c-2.436-8.87-8.838-13.773-12.836-15.647C66.162 47.242 71.783 41.62 73.126 34h-8.058c-1.749 6.184-6.932 11.805-11.867 12.336V34h-8.057v21.611C40.147 54.362 33.838 48.304 33.556 34H25Z" fill="#ffffff" />
+    </svg>
+  </a>
+  <a href="https://t.me/nativeeventsmoscow" target="_blank" rel="nofollow noopener noreferrer" aria-label="telegram">
+    <svg class="social-icon" role="presentation" width="30" height="30" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path fill-rule="evenodd" clip-rule="evenodd" d="M50 100c27.614 0 50-22.386 50-50S77.614 0 50 0 0 22.386 0 50s22.386 50 50 50Zm21.977-68.056c.386-4.38-4.24-2.576-4.24-2.576-3.415 1.414-6.937 2.85-10.497 4.302-11.04 4.503-22.444 9.155-32.159 13.734-5.268 1.932-2.184 3.864-2.184 3.864l8.351 2.577c3.855 1.16 5.91-.129 5.91-.129l17.988-12.238c6.424-4.38 4.882-.773 3.34.773l-13.49 12.882c-2.056 1.804-1.028 3.35-.129 4.123 2.55 2.249 8.82 6.364 11.557 8.16.712.467 1.185.778 1.292.858.642.515 4.111 2.834 6.424 2.319 2.313-.516 2.57-3.479 2.57-3.479l3.083-20.226c.462-3.511.993-6.886 1.417-9.582.4-2.546.705-4.485.767-5.362Z" fill="#ffffff" />
+    </svg>
+  </a>
+</div>
+      </div>
+      <a href="#contact" class="btn btn-white navbar__cta">Написать!</a>
+      <button
+        class="navbar__burger"
+        id="navbar-burger"
+        aria-label="Навигационное меню"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero__bg">
+      <img src="/static/images/hero-bg.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover;" />
+      <div class="hero__filter" />
+    </div>
+    <div class="hero__content container">
+      <div class="hero__logo">
+        <img src="/static/images/logo.png" alt="Native Events" width="120" height="120" />
+      </div>
+      <h1 class="hero__title"><strong>NATIVE EVENTS</strong></h1>
+      <p class="hero__descr">Концерты, шоу, уникальные события</p>
+    </div>
+  </section>
+
+  <!-- Фреймы перехода на подстраницы: Обеспечение событий / Студийная работа -->
+  <section class="services" style="background-color: #141414;">
+    <div class="container">
+      <h2 class="section-title section-title--center">Наши направления</h2>
+      <div class="services__grid">
+        
+        <a
+          href="/events"
+          class="service-card"
+        >
+          <div class="service-card__image">
+            <img src="/static/images/service-3.jpg" alt="ОБЕСПЕЧЕНИЕ СОБЫТИЙ" style="width: 100%; height: 100%; object-fit: cover;" />
+            <div class="service-card__overlay" />
+          </div>
+          <div class="service-card__content">
+            <h3 class="service-card__title">ОБЕСПЕЧЕНИЕ СОБЫТИЙ</h3>
+            <p class="service-card__subtitle">Аренда оборудования и техническое обеспечение</p>
+            <span class="btn btn-gradient service-card__btn">Перейти</span>
+          </div>
+        </a>
+        
+        <a
+          href="/studio"
+          class="service-card"
+        >
+          <div class="service-card__image">
+            <img src="/static/images/service-1.jpg" alt="СТУДИЙНАЯ РАБОТА" style="width: 100%; height: 100%; object-fit: cover;" />
+            <div class="service-card__overlay" />
+          </div>
+          <div class="service-card__content">
+            <h3 class="service-card__title">СТУДИЙНАЯ РАБОТА</h3>
+            <p class="service-card__subtitle">Продюсеры, обучение, проектная работа</p>
+            <span class="btn btn-gradient service-card__btn">Перейти</span>
+          </div>
+        </a>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="projects" id="works">
+    <div class="container">
+      <h2 class="section-title">Проекты</h2>
+    </div>
+    <div class="projects-slider" data-slider="projects">
+      <div class="projects-slider__viewport">
+        
+        <div class="projects-slider__slide" data-slide>
+          <div class="projects-slider__image">
+            <img src="/static/images/project-1.jpg" alt="Рекламный ролик ГПБ" style="width: 100%; height: 100%; object-fit: cover;" />
+            <div class="projects-slider__filter" />
+          </div>
+          <div class="projects-slider__content">
+            <h3 class="projects-slider__title">Рекламный ролик ГПБ</h3>
+            <p class="projects-slider__descr">Реквизит, администрирование, коммуникации</p>
+          </div>
+        </div>
+        
+        <div class="projects-slider__slide" data-slide>
+          <div class="projects-slider__image">
+            <img src="/static/images/project-2.jpg" alt="ЯНДЕКС.ЕДА, конференция &#34;Тема Еды&#34;" style="width: 100%; height: 100%; object-fit: cover;" />
+            <div class="projects-slider__filter" />
+          </div>
+          <div class="projects-slider__content">
+            <h3 class="projects-slider__title">ЯНДЕКС.ЕДА, конференция &#34;Тема Еды&#34;</h3>
+            <p class="projects-slider__descr">Видеоинжиниринг, инсталляции</p>
+          </div>
+        </div>
+        
+        <div class="projects-slider__slide" data-slide>
+          <div class="projects-slider__image">
+            <img src="/static/images/project-3.jpg" alt="Конференция LANGAME" style="width: 100%; height: 100%; object-fit: cover;" />
+            <div class="projects-slider__filter" />
+          </div>
+          <div class="projects-slider__content">
+            <h3 class="projects-slider__title">Конференция LANGAME</h3>
+            <p class="projects-slider__descr">Звуковое сопровождение, звукозапись, трансляция между локациями, зонирование акустики</p>
+          </div>
+        </div>
+        
+        <div class="projects-slider__slide" data-slide>
+          <div class="projects-slider__image">
+            <img src="/static/images/project-4.jpg" alt="Фестиваль &#34;ВКУСЫ РОССИИ&#34; 2025" style="width: 100%; height: 100%; object-fit: cover;" />
+            <div class="projects-slider__filter" />
+          </div>
+          <div class="projects-slider__content">
+            <h3 class="projects-slider__title">Фестиваль &#34;ВКУСЫ РОССИИ&#34; 2025</h3>
+            <p class="projects-slider__descr">Видеоинжиниринг, инсталляции, трансляция</p>
+          </div>
+        </div>
+        
+        <div class="projects-slider__slide" data-slide>
+          <div class="projects-slider__image">
+            <img src="/static/images/project-5.jpg" alt="80 ЛЕТ ПОБЕДЫ, Концерт симфонического оркестра в г. Дубна" style="width: 100%; height: 100%; object-fit: cover;" />
+            <div class="projects-slider__filter" />
+          </div>
+          <div class="projects-slider__content">
+            <h3 class="projects-slider__title">80 ЛЕТ ПОБЕДЫ, Концерт симфонического оркестра в г. Дубна</h3>
+            <p class="projects-slider__descr">Звукорежиссура, co-foh, запись мультитрека, саунд-дизайн, сведение, мастеринг трека</p>
+          </div>
+        </div>
+        
+        <div class="projects-slider__slide" data-slide>
+          <div class="projects-slider__image">
+            <img src="/static/images/project-6.png" alt="&#34;ЩЕЛКУНЧИК&#34;, моноспектакль Максима Аверина с оркестром" style="width: 100%; height: 100%; object-fit: cover;" />
+            <div class="projects-slider__filter" />
+          </div>
+          <div class="projects-slider__content">
+            <h3 class="projects-slider__title">&#34;ЩЕЛКУНЧИК&#34;, моноспектакль Максима Аверина с оркестром</h3>
+            <p class="projects-slider__descr">Звукорежиссура, foh, стейдж-план</p>
+          </div>
+        </div>
+        
+      </div>
+
+      <div class="projects-slider__controls">
+        <button class="projects-slider__arrow projects-slider__arrow--prev" data-prev aria-label="Предыдущий слайд">‹</button>
+        <div class="projects-slider__bullets" data-bullets>
+          
+          <button class="projects-slider__bullet" data-bullet aria-label="Перейти к слайду 1"></button>
+          
+          <button class="projects-slider__bullet" data-bullet aria-label="Перейти к слайду 2"></button>
+          
+          <button class="projects-slider__bullet" data-bullet aria-label="Перейти к слайду 3"></button>
+          
+          <button class="projects-slider__bullet" data-bullet aria-label="Перейти к слайду 4"></button>
+          
+          <button class="projects-slider__bullet" data-bullet aria-label="Перейти к слайду 5"></button>
+          
+          <button class="projects-slider__bullet" data-bullet aria-label="Перейти к слайду 6"></button>
+          
+        </div>
+        <button class="projects-slider__arrow projects-slider__arrow--next" data-next aria-label="Следующий слайд">›</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="gallery">
+    <div class="gallery__grid">
+      
+      <div class="gallery__tile">
+        <div class="gallery__image">
+          <img src="/static/images/project-1.jpg" alt="Рекламный ролик ГПБ" style="width: 100%; height: 100%; object-fit: cover;" />
+        </div>
+        <div class="gallery__text">
+          <h4 class="gallery__title">Рекламный ролик ГПБ</h4>
+          <p class="gallery__descr">Реквизит, администрирование, коммуникации</p>
+        </div>
+      </div>
+      
+      <div class="gallery__tile">
+        <div class="gallery__image">
+          <img src="/static/images/project-2.jpg" alt="ЯНДЕКС.ЕДА, конференция &#34;Тема Еды&#34;" style="width: 100%; height: 100%; object-fit: cover;" />
+        </div>
+        <div class="gallery__text">
+          <h4 class="gallery__title">ЯНДЕКС.ЕДА, конференция &#34;Тема Еды&#34;</h4>
+          <p class="gallery__descr">Видеоинжиниринг, инсталляции</p>
+        </div>
+      </div>
+      
+      <div class="gallery__tile">
+        <div class="gallery__image">
+          <img src="/static/images/project-3.jpg" alt="Конференция LANGAME" style="width: 100%; height: 100%; object-fit: cover;" />
+        </div>
+        <div class="gallery__text">
+          <h4 class="gallery__title">Конференция LANGAME</h4>
+          <p class="gallery__descr">Звуковое сопровождение, звукозапись, трансляция между локациями, зонирование акустики</p>
+        </div>
+      </div>
+      
+      <div class="gallery__tile">
+        <div class="gallery__image">
+          <img src="/static/images/project-4.jpg" alt="Фестиваль &#34;ВКУСЫ РОССИИ&#34; 2025" style="width: 100%; height: 100%; object-fit: cover;" />
+        </div>
+        <div class="gallery__text">
+          <h4 class="gallery__title">Фестиваль &#34;ВКУСЫ РОССИИ&#34; 2025</h4>
+          <p class="gallery__descr">Видеоинжиниринг, инсталляции, трансляция</p>
+        </div>
+      </div>
+      
+      <div class="gallery__tile">
+        <div class="gallery__image">
+          <img src="/static/images/project-5.jpg" alt="80 ЛЕТ ПОБЕДЫ, Концерт симфонического оркестра в г. Дубна" style="width: 100%; height: 100%; object-fit: cover;" />
+        </div>
+        <div class="gallery__text">
+          <h4 class="gallery__title">80 ЛЕТ ПОБЕДЫ, Концерт симфонического оркестра в г. Дубна</h4>
+          <p class="gallery__descr">Звукорежиссура, foh, стейдж-план, запись мультитрека, саунд-дизайн, сведение, мастеринг трека</p>
+        </div>
+      </div>
+      
+      <div class="gallery__tile">
+        <div class="gallery__image">
+          <img src="/static/images/project-6.png" alt="&#34;Щелкунчик&#34;, моноспектакль Максима Аверина с оркестром" style="width: 100%; height: 100%; object-fit: cover;" />
+        </div>
+        <div class="gallery__text">
+          <h4 class="gallery__title">&#34;Щелкунчик&#34;, моноспектакль Максима Аверина с оркестром</h4>
+          <p class="gallery__descr">Звукорежиссура, foh, стейдж-план</p>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- Contact form -->
+  <section class="contact-section">
+    <div class="contact-section__bg">
+      <img src="/static/images/hero-bg.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover;" />
+      <div class="contact-section__filter" />
+    </div>
+    <div class="contact-section__content container">
+      <div class="contact-form" id="contact">
+  <form class="contact-form__form" id="contact-form" novalidate>
+    <h3 class="contact-form__title">Написать!</h3>
+    <div class="contact-form__field">
+      <input type="text" name="Name" placeholder="Имя" required autocomplete="name" />
+    </div>
+    <div class="contact-form__field">
+      <input type="tel" name="Phone" placeholder="Телефон" required pattern="[0-9]*" autocomplete="tel" />
+    </div>
+    <button type="submit" class="btn btn-submit">Отправить</button>
+  </form>
+  <div class="contact-form__success" id="contact-success" style="display: none;">
+    <h3>Спасибо!</h3>
+    <p>Ваша заявка отправлена. Мы свяжемся с вами в ближайшее время.</p>
+  </div>
+</div>
+    </div>
+  </section>
+
+  <footer class="footer" id="contact">
+  <div class="footer__wrapper">
+    <div class="footer__card">
+      <h3 class="footer__title">Контакты</h3>
+      <div class="footer__text">
+        
+        <p class="footer__line">
+          
+          <strong>
+            <a href="tel:+7 963 726 18 77" target="_blank" rel="noreferrer noopener">+7 963 726 18 77</a>
+          </strong>
+          
+          <span>Организация событий, обеспечение концертов</span>
+        </p>
+        
+        <p class="footer__line">
+          
+          <strong>
+            <a href="tel:+79951140907" target="_blank" rel="noreferrer noopener">+7 995 114 09 07</a>
+          </strong>
+          
+          <span>Студийная работа, звукозапись, продвижение артистов</span>
+        </p>
+        
+        <p class="footer__line">
+          
+          <strong>
+            <a href="tel:+7 916 289 90 10" target="_blank" rel="noreferrer noopener">+7 916 289 90 10</a>
+          </strong>
+          
+          <span>Партнёрские программы, сотрудничество, кросс-промо</span>
+        </p>
+        
+        
+        
+        
+      </div>
+      <div class="footer__socials">
+        
+        <div class="social-links">
+  <a href="https://vk.com/nativeevents" target="_blank" rel="nofollow noopener noreferrer" aria-label="vk">
+    <svg class="social-icon" role="presentation" width="25" height="25" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path fill-rule="evenodd" clip-rule="evenodd" d="M50 100c27.614 0 50-22.386 50-50S77.614 0 50 0 0 22.386 0 50s22.386 50 50 50ZM25 34c.406 19.488 10.15 31.2 27.233 31.2h.968V54.05c6.278.625 11.024 5.216 12.93 11.15H75c-2.436-8.87-8.838-13.773-12.836-15.647C66.162 47.242 71.783 41.62 73.126 34h-8.058c-1.749 6.184-6.932 11.805-11.867 12.336V34h-8.057v21.611C40.147 54.362 33.838 48.304 33.556 34H25Z" fill="#ffffff" />
+    </svg>
+  </a>
+  <a href="https://t.me/nativeeventsmoscow" target="_blank" rel="nofollow noopener noreferrer" aria-label="telegram">
+    <svg class="social-icon" role="presentation" width="25" height="25" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path fill-rule="evenodd" clip-rule="evenodd" d="M50 100c27.614 0 50-22.386 50-50S77.614 0 50 0 0 22.386 0 50s22.386 50 50 50Zm21.977-68.056c.386-4.38-4.24-2.576-4.24-2.576-3.415 1.414-6.937 2.85-10.497 4.302-11.04 4.503-22.444 9.155-32.159 13.734-5.268 1.932-2.184 3.864-2.184 3.864l8.351 2.577c3.855 1.16 5.91-.129 5.91-.129l17.988-12.238c6.424-4.38 4.882-.773 3.34.773l-13.49 12.882c-2.056 1.804-1.028 3.35-.129 4.123 2.55 2.249 8.82 6.364 11.557 8.16.712.467 1.185.778 1.292.858.642.515 4.111 2.834 6.424 2.319 2.313-.516 2.57-3.479 2.57-3.479l3.083-20.226c.462-3.511.993-6.886 1.417-9.582.4-2.546.705-4.485.767-5.362Z" fill="#ffffff" />
+    </svg>
+  </a>
+</div>
+      </div>
+    </div>
+    
+    <div class="footer__map">
+      <iframe
+        src="https://www.google.com/maps?q=55.7881024,37.5839889&amp;z=15&amp;output=embed"
+        width="100%"
+        height="100%"
+        style="border: 0; filter: grayscale(1) invert(1) contrast(0.9);"
+        loading="lazy"
+        allowfullscreen
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Карта"
+      ></iframe>
+    </div>
+    
+  </div>
+</footer>
+
+
+  <script src="/static/js/main.js"></script>
+</body>
+</html>

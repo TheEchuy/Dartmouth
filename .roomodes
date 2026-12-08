@@ -36,7 +36,7 @@ customModes:
     groups:
       - read
       - - edit
-        - fileRegex: '^(deps\.versions\.edn|deps\.edn|\.gitignore|docs/.*\.md|\.vscode/.*|scripts/.*|native/.*|src/.*|test/.*|pwa/.*)$'
+        - fileRegex: '^(deps\.versions\.edn|deps\.edn|\.gitignore|docs/.*\.md|\.vscode/.*|\.roo/.*|scripts/.*|native/.*|src/.*|test/.*|pwa/.*)$'
           description: "конфигурация сборки, документация и каркас проекта"
       - command
 
@@ -139,7 +139,7 @@ customModes:
     groups:
       - read
       - - edit
-        - fileRegex: '^src/.*\.clj$|^native/.*\.(lisp|asd)$'
+        - fileRegex: '^src/.*\.clj$|^native/.*\.(lisp|asd)$|^native/static/.*\.(html|css|js|png|jpg|jpeg|svg|ico|webp|woff2?)$'
           description: "исходный код обоих диалектов"
       - command
       - mcp
