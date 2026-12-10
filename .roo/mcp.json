@@ -1,10 +1,24 @@
 {
-  "mcpServers": {
-    "clj-kondo": {
-      "command": "npx",
-      "args": ["-y", "clj-kondo-mcp"],
-      "disabled": false,
-      "alwaysAllow": ["lint_clojure"]
-    }
-  }
+	"mcpServers": {
+		"clj-kondo": {
+			"command": "npx",
+			"args": [
+				"-y",
+				"clj-kondo-mcp"
+			],
+			"disabled": true,
+			"alwaysAllow": [
+				"lint_clojure"
+			]
+		},
+		"clojure-mcp": {
+			"command": "npx",
+			"args": [
+				"-y",
+				"@bhauman/clojure-mcp"
+			],
+			"disabled": true,
+			"alwaysAllow": []
+		}
+	}
 }
